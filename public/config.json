@@ -1,14 +1,17 @@
 {
     "workflowApiVersion": "1.1",
-    "key": "heroku-weather-activity-from-scratch",
-    "name": "Verificador de Clima (Desde Cero)",
-    "description": "Una actividad simple que bifurca el Journey basado en un clima simulado.",
+    "key": "heroku-weather-activity-bryan-final",
+    "name": "Verificador de Clima (Corregido)",
+    "description": "Actividad simple que funciona.",
     "type": "REST",
     "lang": {
         "en-US": {
-            "name": "Weather Checker (From Scratch)",
-            "description": "A simple activity that splits the Journey based on a simulated weather condition."
+            "name": "Weather Checker (Fixed)",
+            "description": "Simple working activity."
         }
+    },
+    "metaData": {
+        "icon": "images/icon.png"
     },
     "arguments": {
         "execute": {
@@ -33,6 +36,6 @@
         }
     },
     "edit": {
-         "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/index.html"
+        "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/index.html"
     }
 }
