@@ -32,18 +32,6 @@
             "fullscreen": false
         }
     },
-    "outcomes": [
-        {
-            "key": "soleado",
-            "name": "Soleado",
-            "description": "Rama para cuando el clima es bueno."
-        },
-        {
-            "key": "lluvioso",
-            "name": "Lluvioso",
-            "description": "Rama para cuando el clima es malo."
-        }
-    ],
     "edit": {
          "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/index.html"
     }
