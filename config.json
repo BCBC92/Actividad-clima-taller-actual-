@@ -1,0 +1,50 @@
+{
+    "workflowApiVersion": "1.1",
+    "key": "heroku-weather-activity-from-scratch",
+    "name": "Verificador de Clima (Desde Cero)",
+    "description": "Una actividad simple que bifurca el Journey basado en un clima simulado.",
+    "type": "REST",
+    "lang": {
+        "en-US": {
+            "name": "Weather Checker (From Scratch)",
+            "description": "A simple activity that splits the Journey based on a simulated weather condition."
+        }
+    },
+    "arguments": {
+        "execute": {
+            "inArguments": [],
+            "outArguments": [],
+            "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/journeybuilder/execute",
+            "verb": "POST",
+            "useJwt": false,
+            "timeout": 10000
+        }
+    },
+    "configurationArguments": {
+        "save": { "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/journeybuilder/save" },
+        "publish": { "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/journeybuilder/publish" },
+        "validate": { "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/journeybuilder/validate" }
+    },
+    "userInterfaces": {
+        "configModal": {
+            "height": 300,
+            "width": 500,
+            "fullscreen": false
+        }
+    },
+    "outcomes": [
+        {
+            "key": "soleado",
+            "name": "Soleado",
+            "description": "Rama para cuando el clima es bueno."
+        },
+        {
+            "key": "lluvioso",
+            "name": "Lluvioso",
+            "description": "Rama para cuando el clima es malo."
+        }
+    ],
+    "edit": {
+         "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/index.html"
+    }
+}
