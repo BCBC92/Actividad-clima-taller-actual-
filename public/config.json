@@ -1,13 +1,13 @@
 {
     "workflowApiVersion": "1.1",
-    "key": "heroku-weather-activity-bryan-final",
-    "name": "Verificador de Clima (Corregido)",
-    "description": "Actividad simple que funciona.",
+    "key": "bryan-final-activity-key",
+    "name": "Actividad de Clima (Definitiva)",
+    "description": "Una actividad simple que funciona.",
     "type": "REST",
     "lang": {
         "en-US": {
-            "name": "Weather Checker (Fixed)",
-            "description": "Simple working activity."
+            "name": "Weather Activity (Final)",
+            "description": "A simple, working activity."
         }
     },
     "metaData": {
@@ -30,12 +30,9 @@
     },
     "userInterfaces": {
         "configModal": {
-            "height": 300,
-            "width": 500,
-            "fullscreen": false
+            "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/index.html",
+            "height": 400,
+            "width": 600
         }
-    },
-    "edit": {
-        "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/index.html"
     }
 }
