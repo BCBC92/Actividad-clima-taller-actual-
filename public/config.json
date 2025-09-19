@@ -1,12 +1,12 @@
 {
     "workflowApiVersion": "1.1",
-    "key": "bryan-final-activity-key",
-    "name": "Actividad de Clima (Definitiva)",
-    "description": "Una actividad simple que funciona.",
+    "key": "bryan-final-activity-key-v2",
+    "name": "Actividad de Clima (Versión Final)",
+    "description": "Actividad simple que funciona.",
     "type": "REST",
     "lang": {
         "en-US": {
-            "name": "Weather Activity (Final)",
+            "name": "Weather Activity (Final Version)",
             "description": "A simple, working activity."
         }
     },
@@ -30,7 +30,7 @@
     },
     "userInterfaces": {
         "configModal": {
-            "url": "https://afternoon-everglades-48208-cfa56adbea8e.herokuapp.com/index.html",
+            "url": "index.html",
             "height": 400,
             "width": 600
         }
